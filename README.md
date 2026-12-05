@@ -1,3 +1,5 @@
+[![CI](https://github.com/Sohil8639/devops-ai-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohil8639/devops-ai-portfolio/actions/workflows/ci.yml)
+
 # DevOps + AI Portfolio
 
 Four small, free projects that share one app:
