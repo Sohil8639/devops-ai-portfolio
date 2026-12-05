@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: demo-app
-          image: demo-app:local          # loaded into kind, see README
+          image: ghcr.io/sohil8639/demo-app:latest          # loaded into kind, see README
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
@@ -37,5 +37,5 @@ spec:
               cpu: 50m
               memory: 64Mi
             limits:
-              cpu: 200m
-              memory: 128Mi
+              cpu: 500m
+              memory: 256Mi
